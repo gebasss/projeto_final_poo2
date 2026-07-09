@@ -1,0 +1,10 @@
+C:\projetos-poo\backend\src\main\java\br\edu\ifg\academico\AcademicoApplication.java
+C:\projetos-poo\backend\src\main\java\br\edu\ifg\academico\config\Config.java
+C:\projetos-poo\backend\src\main\java\br\edu\ifg\academico\entities\Aluno.java
+C:\projetos-poo\backend\src\main\java\br\edu\ifg\academico\entities\Curso.java
+C:\projetos-poo\backend\src\main\java\br\edu\ifg\academico\repositories\AlunoRepository.java
+C:\projetos-poo\backend\src\main\java\br\edu\ifg\academico\repositories\CursoRepository.java
+C:\projetos-poo\backend\src\main\java\br\edu\ifg\academico\resources\AlunoResource.java
+C:\projetos-poo\backend\src\main\java\br\edu\ifg\academico\resources\CursoResource.java
+C:\projetos-poo\backend\src\main\java\br\edu\ifg\academico\services\AlunoService.java
+C:\projetos-poo\backend\src\main\java\br\edu\ifg\academico\services\CursoService.java
